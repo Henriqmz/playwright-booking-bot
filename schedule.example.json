@@ -1,0 +1,5 @@
+{
+  "preferred_rooms": ["Sala Paulista", "Sala Faria Lima", "Cabine Silenciosa"],
+  "preferred_times": ["09:00", "10:00", "14:00"],
+  "avoid_times": ["12:00"]
+}
