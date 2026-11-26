@@ -1,5 +1,7 @@
 # Playwright Booking Bot (Automação Web & Agendador Resiliente)
 
+![Portal Demo Playwright Booking Bot](docs/preview.png)
+
 Robô de automação web em Python + Playwright para reserva automatizada de horários em portais web (domínio de demonstração: **Coworking / Salas de Reunião**), com motor de regras de prioridade, retentativas automáticas, captura de screenshot em erro e alertas via Telegram/Console.
 
 > **100% demonstrável sem depender de sites externos:** inclui um **portal web local de demonstração** (`demo_portal/server.py`) com login e grade de horários interativa para testar o fluxo ponta a ponta na sua máquina.
